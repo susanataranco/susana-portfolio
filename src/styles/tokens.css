@@ -1,0 +1,62 @@
+/*
+ * Design tokens — mirrors the Figma variables 1:1.
+ * Names match each variable's WEB code syntax in Figma.
+ * Primitives hold raw values; semantic tokens only reference primitives.
+ */
+
+:root {
+  /* Primitives */
+  --gray-950: #0b0d10;
+  --gray-900: #14181d;
+  --gray-800: #1f252d;
+  --gray-500: #667085;
+  --gray-400: #9aa4b2;
+  --gray-50: #f2f4f7;
+  --lime-400: #b8f34a;
+
+  /* Semantic colors */
+  --bg-base: var(--gray-950);
+  --bg-surface: var(--gray-900);
+  --bg-elevated: var(--gray-800);
+  --text-primary: var(--gray-50);
+  --text-muted: var(--gray-400);
+  --text-on-accent: var(--gray-950);
+  --accent-default: var(--lime-400);
+  --border-subtle: var(--gray-800);
+  --border-strong: var(--gray-500);
+  --focus-ring: var(--lime-400);
+
+  /* Spacing */
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --space-96: 96px;
+
+  /* Typography — families come from next/font (see layout.tsx) */
+  --font-heading: var(--font-space-grotesk), system-ui, sans-serif;
+  --font-body: var(--font-inter), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 20px;
+  --font-size-xl: 24px;
+  --font-size-2xl: 32px;
+  --font-size-3xl: 48px;
+  --font-size-4xl: 64px;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+}
