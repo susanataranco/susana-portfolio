@@ -1,0 +1,98 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-8);
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-weight: var(--font-weight-medium);
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 120ms ease-out,
+    border-color 120ms ease-out;
+}
+
+/* Focus: same ring for keyboard and gamepad, 2px with 2px offset */
+.button:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Sizes */
+.sm {
+  height: 32px;
+  padding-inline: var(--space-12);
+  font-size: var(--font-size-sm);
+}
+
+.md {
+  height: 40px;
+  padding-inline: var(--space-16);
+  font-size: var(--font-size-sm);
+}
+
+.lg {
+  height: 48px;
+  padding-inline: var(--space-24);
+  font-size: var(--font-size-md);
+}
+
+.icon {
+  display: inline-flex;
+  width: 16px;
+  height: 16px;
+}
+
+.lg .icon {
+  width: 20px;
+  height: 20px;
+}
+
+/* Variants */
+.primary {
+  background: var(--accent-default);
+  color: var(--text-on-accent);
+}
+
+.secondary {
+  border-color: var(--border-strong);
+}
+
+/* Hover only on devices that really hover (avoids sticky hover on touch) */
+@media (hover: hover) {
+  .primary:hover:not(:disabled) {
+    background: color-mix(in srgb, var(--accent-default) 88%, transparent);
+  }
+
+  .secondary:hover:not(:disabled) {
+    background: var(--bg-elevated);
+    border-color: var(--text-muted);
+  }
+
+  .ghost:hover:not(:disabled) {
+    background: var(--bg-elevated);
+  }
+}
+
+.primary:active:not(:disabled) {
+  background: color-mix(in srgb, var(--accent-default) 76%, transparent);
+}
+
+.secondary:active:not(:disabled) {
+  background: var(--bg-surface);
+  border-color: var(--accent-default);
+}
+
+.ghost:active:not(:disabled) {
+  background: var(--bg-surface);
+}
