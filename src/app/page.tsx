@@ -1,5 +1,6 @@
 import { Button } from "@/components/Button";
 import styles from "./page.module.css";
+import {Tag} from "@/components/Tag";
 
 const variants = ["primary", "secondary", "ghost"] as const;
 const sizes = ["sm", "md", "lg"] as const;
@@ -24,6 +25,13 @@ export default function Home() {
           </Button>
         </section>
       ))}
+
+    <h2 className={styles.title}>Tag</h2>
+    <section className={styles.row} aria-label="tags">
+        <Tag label="React" />
+        <Tag label="TypeScript" />
+        <Tag label="Coherent Gameface" />
+    </section>
     </main>
   );
 }

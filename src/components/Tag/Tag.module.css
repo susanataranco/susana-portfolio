@@ -1,0 +1,9 @@
+.tag {
+    display: inline-flex;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-strong);
+    padding: var(--space-4) var(--space-8);
+    color: var(--text-muted);
+    font-family: var(--font-mono), monospace;
+    font-size: var(--font-size-xs);
+}
